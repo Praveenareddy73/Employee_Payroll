@@ -157,4 +157,4 @@ Upon first run, the database seeder automatically creates the following default 
 * `GET /api/reports/payroll/csv` - Export computed payroll sheets in CSV.
 
 ### 6. Dashboard (Admin Only)
-* `GET /api/dashboard/stats` - Fetch overall aggregates (total headcounts, monthly commitment sum, headcount graphs, salary distributions, and monthly expenses trend).
+* `GET /api/dashboard/stats` - Fetch overall aggregates (total headcounts, monthly commitment sum, headcount graphs, salary distributions, and monthly expenses trend)
